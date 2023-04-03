@@ -6,6 +6,7 @@ Links a las entregas de la Parte 1 del proyecto:
 
 3. Notebook: Disponible en el código de este repositorio.
 
+4. Video: Disponible en el código de este repositorio y en el paddlet.
 
 --------------------------------------------------------------------------------------------------------------------------------------
 
