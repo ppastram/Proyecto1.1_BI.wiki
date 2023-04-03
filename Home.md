@@ -4,6 +4,7 @@ Links a las entregas de la Parte 1 del proyecto:
 
 2. Presentación: [Presentación.pdf](https://github.com/ppastram/Proyecto1.1_BI/files/11134440/Presentacion.pdf)
 
+3. Notebook: Disponible en el código de este repositorio.
 
 
 --------------------------------------------------------------------------------------------------------------------------------------
