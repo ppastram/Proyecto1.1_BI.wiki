@@ -6,6 +6,9 @@ Links a las entregas de la Parte 1 del proyecto:
 
 
 Grupo 19:
+
 Santiago Campo - 201921995
+
 Camilo Falla - 201821059
+
 Pablo Pastrana - 201822920
