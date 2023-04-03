@@ -5,6 +5,9 @@ Links a las entregas de la Parte 1 del proyecto:
 2. Presentación: [Presentación.pdf](https://github.com/ppastram/Proyecto1.1_BI/files/11134440/Presentacion.pdf)
 
 
+--------------------------------------------------------------------------------------------------------------------------------------
+
+
 Grupo 19:
 
 Santiago Campo - 201921995
